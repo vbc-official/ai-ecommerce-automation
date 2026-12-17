@@ -17,6 +17,8 @@ metadata:
 
 # AI E-commerce Automation
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill giúp chủ shop trực tuyến thiết kế, chuẩn hóa và triển khai hệ thống tự động hóa vận hành bán hàng đa kênh: đồng bộ SKU/tồn kho thời gian thực, định tuyến đơn hàng thông minh, cảnh báo tồn kho thấp và chăm sóc khách hàng tự động theo từng trạng thái đơn.
 
 ## Khi nào kích hoạt (When to Use)

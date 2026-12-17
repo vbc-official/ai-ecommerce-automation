@@ -1,6 +1,6 @@
 {
   "name": "ai-ecommerce-automation",
-  "displayName": "AI E-commerce Automation - Tự động hóa việc cập nhật sản phẩm và đơn hàng",
+  "displayName": "AI E-commerce Automation - Automate multi-channel product and order workflows | Tự động hóa việc cập nhật sản phẩm và đơn hàng",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-ecommerce-automation",
   "homepage": "https://github.com/vbc-official/ai-ecommerce-automation",
-  "description": "Tự động hóa việc cập nhật sản phẩm và đơn hàng. Dành cho Chủ shop trực tuyến.",
+  "description": "Automate multi-channel product and order workflows. Tự động hóa việc cập nhật sản phẩm và đơn hàng. Target: Online Sellers / Chủ shop trực tuyến.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Chủ shop bán đồng thời trên nhiều kênh (Shopee, TikTok Shop, Lazada, Haravan/Sapo/WooCommerce/Shopify) và thường xuyên bị lệch tồn kho hoặc hủy đơn do hết hàng",

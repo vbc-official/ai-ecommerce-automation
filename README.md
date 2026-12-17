@@ -1,12 +1,13 @@
 # AI E-commerce Automation
 
-> **Tự động hóa việc cập nhật sản phẩm và đơn hàng.** - Dành cho **Chủ shop trực tuyến** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, E-commerce, Automation`
+> **EN:** Automate multi-channel product and order workflows | **VI:** Tự động hóa việc cập nhật sản phẩm và đơn hàng
+> **Target Users / Đối tượng:** Online Sellers / Chủ shop trực tuyến | **Group:** Có thể thu phí | **Categories:** `New Skills, E-commerce, Automation`
 
-Tự động hóa việc cập nhật sản phẩm và đơn hàng.
+Automate multi-channel product and order workflows. Tự động hóa việc cập nhật sản phẩm và đơn hàng.
 
 ---
 
-## Khi nào sử dụng (When to Use)
+## When to Use / Khi nào sử dụng
 
 - Chủ shop bán đồng thời trên nhiều kênh (Shopee, TikTok Shop, Lazada, Haravan/Sapo/WooCommerce/Shopify) và thường xuyên bị lệch tồn kho hoặc hủy đơn do hết hàng.
 - Cần tự động hóa quy trình cập nhật giá, mô tả, biến thể sản phẩm hàng loạt từ Google Sheets / ERP lên các sàn TMĐT.
@@ -14,7 +15,7 @@ Tự động hóa việc cập nhật sản phẩm và đơn hàng.
 - Cần xây dựng chuỗi tin nhắn tự động theo hành trình đơn hàng (`Đang đóng gói` -> `Đang giao` -> `Giao thành công` -> `Xin đánh giá 5*`).
 - Muốn tự động tổng hợp báo cáo doanh thu, tỷ lệ hoàn hàng và tồn kho chậm luân chuyển (Dead Stock) hàng tuần để tối ưu dòng tiền nhập hàng.
 
-## Quy trình thực hiện (Workflow)
+## Workflow / Quy trình thực hiện
 
 1. Chuẩn hóa Master SKU & Ma trận đồng bộ
 2. Thiết kế kiến trúc Webhook & Đồng bộ tồn kho
@@ -22,30 +23,30 @@ Tự động hóa việc cập nhật sản phẩm và đơn hàng.
 4. Thiết lập chuỗi thông báo khách hàng & Xin đánh giá 5*
 5. Kiểm thử Sandbox, Xử lý lỗi & Bàn giao vận hành
 
-## Tài liệu bên trong
+## Inside This Skill / Tài liệu bên trong
 
-- [skills/ai-ecommerce-automation/SKILL.md](./skills/ai-ecommerce-automation/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-ecommerce-automation/references/templates.md](./skills/ai-ecommerce-automation/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-ecommerce-automation/SKILL.md](./skills/ai-ecommerce-automation/SKILL.md) - Operating manual, Smart Defaults, output blueprint, and validation checklist.
+- [skills/ai-ecommerce-automation/references/templates.md](./skills/ai-ecommerce-automation/references/templates.md) - Copy-ready English & Vietnamese templates and worked examples.
 
 ---
 
-## Cài đặt (Installation)
+## Installation / Cài đặt
 
 ```bash
 git clone https://github.com/vbc-official/ai-ecommerce-automation.git
 ```
 
-### Antigravity (dạng Plugin)
-Chép thư mục `ai-ecommerce-automation/` vào:
+### Antigravity (Plugin)
+Copy `ai-ecommerce-automation/` into your plugins directory / Chép thư mục `ai-ecommerce-automation/` vào:
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\ai-ecommerce-automation\`
 - **macOS / Linux:** `~/.gemini/config/plugins/ai-ecommerce-automation/`
 
-### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (dạng Skill độc lập)
-Chép thư mục `skills/ai-ecommerce-automation/` vào thư mục skills tương ứng (`~/.gemini/config/skills/`, `~/.claude/skills/`, hoặc `.agents/skills/` trong dự án).
+### Antigravity / Gemini CLI / Claude Code / Codex / Cursor (Standalone Skill)
+Copy `skills/ai-ecommerce-automation/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `.agents/skills/` in your project.
 
 ---
 
-## Giấy phép
+## License / Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
-Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
+Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
