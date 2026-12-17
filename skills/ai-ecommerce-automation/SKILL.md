@@ -30,7 +30,7 @@ Skill giúp chủ shop trực tuyến thiết kế, chuẩn hóa và triển kha
 
 ## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
 
-Hỏi ngắn gọn tối đa 3–4 ý nếu người dùng chưa cung cấp đủ; áp dụng mặc định thông minh cho phần còn lại:
+Hỏi ngắn gọn tối đa 3-4 ý nếu người dùng chưa cung cấp đủ; áp dụng mặc định thông minh cho phần còn lại:
 
 | Tham số đầu vào | Giá trị mặc định (Smart Default) | Ghi chú khai thác |
 |---|---|---|
@@ -62,8 +62,8 @@ Hỏi ngắn gọn tối đa 3–4 ý nếu người dùng chưa cung cấp đ�
   1. `Đang đóng gói`: Xác nhận đơn, dự kiến thời gian bàn giao ĐVVC.
   2. `Đang giao`: Gửi mã vận đơn + link tra cứu hành trình.
   3. `Giao thành công`: Hướng dẫn sử dụng/bảo quản + chính sách đổi trả nhanh.
-  4. `Xin đánh giá 5*` (sau 24–48h giao thành công): Mời đánh giá kèm ưu đãi voucher cho lần mua sau (tuân thủ chính sách không ép buộc của sàn).
-- Áp dụng **Quiet Hours Gate** (chỉ gửi tin trong khung 08:30–20:30) và **Frequency Cap** để tránh làm phiền khách mua nhiều đơn cùng lúc.
+  4. `Xin đánh giá 5*` (sau 24-48h giao thành công): Mời đánh giá kèm ưu đãi voucher cho lần mua sau (tuân thủ chính sách không ép buộc của sàn).
+- Áp dụng **Quiet Hours Gate** (chỉ gửi tin trong khung 08:30-20:30) và **Frequency Cap** để tránh làm phiền khách mua nhiều đơn cùng lúc.
 
 ### Bước 5: Kiểm thử Sandbox, Xử lý lỗi & Bàn giao vận hành
 - Thiết lập nhánh **Error Handling / Dead-Letter Queue (DLQ)**: lưu các đơn/SKU đồng bộ thất bại vào sheet `Sync_Errors` kèm mã lỗi API và retry tự động 3 lần theo exponential backoff.
@@ -87,7 +87,7 @@ Mỗi lần thực thi cần xuất đủ 4 phần rõ ràng, sẵn sàng triể
    - Ngưỡng `Safety_Stock` theo tốc độ bán trung bình 7 ngày và mẫu tin nhắn cảnh báo Telegram/Zalo.
 4. **Kịch bản Chăm sóc khách hàng tự động (4-Stage Notification Copy)**:
    - Nội dung tin nhắn chuẩn cho 4 trạng thái: `Đang đóng gói` -> `Đang giao` -> `Giao thành công` -> `Xin đánh giá 5*`.
-   - Biến cá nhân hóa (`{{ten_khach}}`, `{{ma_don}}`, `{{ma_van_don}}`, `{{ten_dvvc}}`) và quy tắc Quiet Hours (08:30–20:30).
+   - Biến cá nhân hóa (`{{ten_khach}}`, `{{ma_don}}`, `{{ma_van_don}}`, `{{ten_dvvc}}`) và quy tắc Quiet Hours (08:30-20:30).
 
 ## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
 
@@ -96,6 +96,6 @@ Trước khi bàn giao giải pháp cho chủ shop, kiểm tra toàn bộ các t
 - [ ] Có `Master_SKU` thống nhất và `Buffer_Stock` chống oversell giữa Shopee, TikTok Shop, Lazada, Website.
 - [ ] Có cả cơ chế **Webhook thời gian thực** lẫn **Cron Polling dự phòng** và kiểm tra trùng lặp (`Idempotency Key`).
 - [ ] Nhánh xử lý lỗi (API rate limit 429, token hết hạn, mất kết nối) được ghi log và cảnh báo về kênh nội bộ.
-- [ ] Chuỗi 4 trạng thái thông báo khách hàng có biến cá nhân hóa đầy đủ và đúng thời điểm gửi (tránh gửi ban đêm 22h–7h).
+- [ ] Chuỗi 4 trạng thái thông báo khách hàng có biến cá nhân hóa đầy đủ và đúng thời điểm gửi (tránh gửi ban đêm 22h-7h).
 - [ ] Đã đính kèm ít nhất 1 kịch bản kiểm thử thực tế (tạo đơn -> trừ kho -> hủy đơn -> hoàn kho) để chủ shop nghiệm thu.
 - [ ] Có lịch đối soát tồn kho cuối ngày (End-of-Day Reconciliation) đảm bảo không lệch số liệu giữa sàn và kho thực.

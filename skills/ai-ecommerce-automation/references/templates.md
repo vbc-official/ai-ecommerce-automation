@@ -20,7 +20,7 @@
    > "Tin vui cho {{ten_khach}}! Đơn `#{{ma_don}}` đã lên xe giao đến bạn. Mã vận đơn: `{{ma_van_don}}` ({{ten_dvvc}}). Bạn để ý điện thoại giúp shop nhé!"
 3. **Giao thành công (Trigger: Trạng thái `DELIVERED`)**
    > "Đơn `#{{ma_don}}` đã giao thành công! {{ten_shop}} gửi bạn hướng dẫn bảo quản nhanh: [Link]. Nếu sản phẩm có bất kỳ lỗi nhỏ nào, nhắn ngay cho shop trong 7 ngày để được đổi mới miễn phí ạ."
-4. **Xin đánh giá 5* (Trigger: Sau 24h kể từ lúc `DELIVERED`, khung giờ 09:00–20:00)**
+4. **Xin đánh giá 5* (Trigger: Sau 24h kể từ lúc `DELIVERED`, khung giờ 09:00-20:00)**
    > "Chào {{ten_khach}}, bạn đã dùng {{ten_san_pham}} chưa ạ? Nếu hài lòng, bạn tặng {{ten_shop}} 1 đánh giá 5 sao kèm ảnh thực tế nhé. Shop xin gửi tặng mã `CAMON15K` giảm 15.000đ cho đơn tiếp theo ạ!"
 
 ---
@@ -52,7 +52,7 @@
 
 ## Worked Example (Ví dụ thực tế tại Việt Nam)
 
-**Bối cảnh:** Shop thời trang nữ *Mây Boutique* bán 80–120 đơn/ngày trên Shopee (60%), TikTok Shop (30%) và Website Haravan (10%). Trước đây nhân viên sửa tồn kho tay mỗi tối nên hay bị khách đặt trùng size hết hàng khi livestream TikTok, mất điểm sao quả tạ trên Shopee.
+**Bối cảnh:** Shop thời trang nữ *Mây Boutique* bán 80-120 đơn/ngày trên Shopee (60%), TikTok Shop (30%) và Website Haravan (10%). Trước đây nhân viên sửa tồn kho tay mỗi tối nên hay bị khách đặt trùng size hết hàng khi livestream TikTok, mất điểm sao quả tạ trên Shopee.
 
 **Giải pháp triển khai bằng Google Sheets + n8n:**
 1. **Chuẩn hóa 150 biến thể** sang mã `Master_SKU` dạng `DAM-LUA-KEM-S`, đặt `Buffer_FlashSale = 3` cho các mẫu hot.

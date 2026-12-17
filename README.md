@@ -1,6 +1,6 @@
-# AI E-commerce Automation (`AI-53`)
+# AI E-commerce Automation
 
-> **Tự động hóa việc cập nhật sản phẩm và đơn hàng.** — Dành cho **Chủ shop trực tuyến** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, E-commerce, Automation`
+> **Tự động hóa việc cập nhật sản phẩm và đơn hàng.** - Dành cho **Chủ shop trực tuyến** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, E-commerce, Automation`
 
 Tự động hóa việc cập nhật sản phẩm và đơn hàng.
 
@@ -16,15 +16,16 @@ Tự động hóa việc cập nhật sản phẩm và đơn hàng.
 
 ## Quy trình thực hiện (Workflow)
 
-1. `Đang đóng gói`: Xác nhận đơn, dự kiến thời gian bàn giao ĐVVC.
-2. `Đang giao`: Gửi mã vận đơn + link tra cứu hành trình.
-3. `Giao thành công`: Hướng dẫn sử dụng/bảo quản + chính sách đổi trả nhanh.
-4. `Xin đánh giá 5*` (sau 24–48h giao thành công): Mời đánh giá kèm ưu đãi voucher cho lần mua sau (tuân thủ chính sách không ép buộc của sàn).
+1. Chuẩn hóa Master SKU & Ma trận đồng bộ
+2. Thiết kế kiến trúc Webhook & Đồng bộ tồn kho
+3. Tự động hóa định tuyến đơn & Cảnh báo Low-Stock
+4. Thiết lập chuỗi thông báo khách hàng & Xin đánh giá 5*
+5. Kiểm thử Sandbox, Xử lý lỗi & Bàn giao vận hành
 
 ## Tài liệu bên trong
 
-- [skills/ai-ecommerce-automation/SKILL.md](./skills/ai-ecommerce-automation/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-ecommerce-automation/references/templates.md](./skills/ai-ecommerce-automation/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-ecommerce-automation/SKILL.md](./skills/ai-ecommerce-automation/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-ecommerce-automation/references/templates.md](./skills/ai-ecommerce-automation/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -46,5 +47,5 @@ Chép thư mục `skills/ai-ecommerce-automation/` vào thư mục skills tươn
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
