@@ -1,0 +1,18 @@
+{
+  "name": "ai-ecommerce-automation",
+  "displayName": "AI E-commerce Automation (AI-53) — Tự động hóa việc cập nhật sản phẩm và đơn hàng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-ecommerce-automation",
+  "homepage": "https://github.com/vbc-official/ai-ecommerce-automation",
+  "description": "Tự động hóa việc cập nhật sản phẩm và đơn hàng. Dành cho Chủ shop trực tuyến.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Chủ shop bán đồng thời trên nhiều kênh (Shopee, TikTok Shop, Lazada, Haravan/Sapo/WooCommerce/Shopify) và thường xuyên bị lệch tồn kho hoặc hủy đơn do hết hàng",
+    "Cần tự động hóa quy trình cập nhật giá, mô tả, biến thể sản phẩm hàng loạt từ Google Sheets / ERP lên các sàn TMĐT",
+    "Muốn thiết lập luồng xử lý đơn hàng tự động: nhận webhook đơn mới, phân bổ kho/đơn vị vận chuyển, phát cảnh báo low-stock qua Zalo OA / Telegram / Slack"
+  ]
+}
