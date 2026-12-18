@@ -1,18 +1,7 @@
 ---
 name: ai-ecommerce-automation
-description: Tự động hóa việc cập nhật sản phẩm và đơn hàng đa kênh (Shopee, TikTok Shop, Lazada, Website), đồng bộ tồn kho SKU, định tuyến đơn hàng, cảnh báo hết hàng và gửi thông báo trạng thái tự động cho khách hàng.
-metadata:
-  code: AI-53
-  title: "AI E-commerce Automation"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Chủ shop trực tuyến"
-  menu_categories:
-    - "New Skills"
-    - "E-commerce"
-    - "Automation"
-  version: "1.0.0"
+description: >-
+  Use when applying AI E-commerce Automation: Tự động hóa việc cập nhật sản phẩm và đơn hàng đa kênh (Shopee, TikTok Shop, Lazada, Website), đồng bộ tồn kho SKU, định tuyến đơn hàng, cảnh báo hết hàng và gửi thông báo trạng thái tự động cho khách hàng.
 ---
 
 # AI E-commerce Automation
