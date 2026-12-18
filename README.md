@@ -56,6 +56,14 @@ Copy `skills/ai-ecommerce-automation/` into `~/.gemini/config/skills/`, `~/.clau
 - *"Cần tự động hóa quy trình cập nhật giá, mô tả, biến thể sản phẩm hàng loạt từ Google Sheets / ERP lên các sàn TMĐT"*
 - *"Muốn thiết lập luồng xử lý đơn hàng tự động: nhận webhook đơn mới, phân bổ kho/đơn vị vận chuyển, phát cảnh báo low-stock qua Zalo OA / Telegram / Slack"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Automate multi-channel product and order workflows
+- **Target Audience:** Online Sellers
+- **Operating Manual:** See [skills/ai-ecommerce-automation/SKILL.md](./skills/ai-ecommerce-automation/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-ecommerce-automation to automate multi-channel product and order workflows."*
+
 ---
 
 ## License / Giấy phép

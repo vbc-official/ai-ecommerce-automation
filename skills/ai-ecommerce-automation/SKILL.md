@@ -1,7 +1,7 @@
 ---
 name: ai-ecommerce-automation
 description: >-
-  Use when applying AI E-commerce Automation: Tự động hóa việc cập nhật sản phẩm và đơn hàng đa kênh (Shopee, TikTok Shop, Lazada, Website), đồng bộ tồn kho SKU, định tuyến đơn hàng, cảnh báo hết hàng và gửi thông báo trạng thái tự động cho khách hàng.
+  Use when you need to automate multi-channel product and order workflows | Kích hoạt khi cần tự động hóa việc cập nhật sản phẩm và đơn hàng.
 ---
 
 # AI E-commerce Automation
